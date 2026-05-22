@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jade Adonis Cordero | IT Professional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">JAC<span>.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-sun" id="themeIcon"></i>
+                    <span id="themeText">Light</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" onclick="closeMobileMenu()">About</a>
+        <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+        <a href="#experience" onclick="closeMobileMenu()">Experience</a>
+        <a href="#portfolio" onclick="closeMobileMenu()">Portfolio</a>
+        <a href="#education" onclick="closeMobileMenu()">Education</a>
+        <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    Open to opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Jade Adonis</span><br>Cordero
+                </h1>
+                <p class="hero-subtitle">IT Graduate &amp; Software Developer</p>
+                <p class="hero-description">
+                    A Bachelor of Information Technology graduate specializing in software development,
+                    software testing, and IT infrastructure support. I build quality software and deliver
+                    reliable technical solutions with precision and care.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Get In Touch
+                    </a>
+                    <a href="#portfolio" class="btn-secondary">
+                        <i class="fas fa-briefcase"></i> View Portfolio
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <div class="profile-avatar">JC</div>
+                    <div class="profile-name">Jade Adonis Cordero</div>
+                    <div class="profile-role">Information Technology Graduate</div>
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">4+</div>
+                            <div class="stat-label">Years Exp</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Roles</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">1</div>
+                            <div class="stat-label">Degree</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Who I Am</h2>
+                <p class="section-subtitle">A detail-oriented IT professional combining technical expertise with real-world operational experience.</p>
+            </div>
+            <div class="about-grid fade-in">
+                <div class="about-info">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-user"></i></div>
+                        <div class="info-text">
+                            <small>Full Name</small>
+                            <span>Jade Adonis Cordero</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-text">
+                            <small>Location</small>
+                            <span>Concepcion, Tarlac, Philippines</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-phone"></i></div>
+                        <div class="info-text">
+                            <small>Phone</small>
+                            <a href="tel:09566900806">09566900806</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="info-text">
+                            <small>Email</small>
+                            <a href="mailto:jadejec.jc@gmail.com">jadejec.jc@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fab fa-linkedin"></i></div>
+                        <div class="info-text">
+                            <small>LinkedIn</small>
+                            <a href="https://www.linkedin.com/in/jade-adonis-cordero-987897201" target="_blank">jade-adonis-cordero</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="info-text">
+                            <small>Degree</small>
+                            <span>BS Information Technology</span>
+                        </div>
+                    </div>
+                    <div class="info-item" style="border-bottom: none; padding-bottom: 0; flex-direction: column; gap: 0.6rem;">
+                        <p style="font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700;">Languages</p>
+                        <div class="languages-row">
+                            <span class="lang-tag"><i class="fas fa-comment"></i> Filipino</span>
+                            <span class="lang-tag"><i class="fas fa-comment"></i> English</span>
+                            <span class="lang-tag"><i class="fas fa-comment"></i> Kapampangan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <h3>A Passionate <span style="color: var(--accent);">IT Professional</span></h3>
+                    <p>
+                        I am a Bachelor of Information Technology graduate with a strong foundation in software
+                        development, software testing, and IT infrastructure support. My technical expertise spans
+                        frontend development using Flutter, HTML/CSS/JS, and Bootstrap, paired with solid
+                        database management in MySQL.
+                    </p>
+                    <p>
+                        During my internship at Marriott Hotels, I gained hands-on experience in network
+                        troubleshooting, database management, hardware and software support, and server
+                        monitoring. As Project Manager for the iGearSync Tool thesis, I led front-end development,
+                        created comprehensive test plans, and implemented Agile methodology throughout the project lifecycle.
+                    </p>
+                    <p>
+                        Beyond IT, I bring four years of professional experience in production operations at
+                        UET International Corporation — where I developed strong analytical skills, sharp attention
+                        to detail, and the ability to deliver high-quality results under pressure. These qualities
+                        translate directly into my technical work every day.
+                    </p>
+                    <div style="margin-top: 1.5rem;">
+                        <p style="font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 0.7rem;">Technologies I Work With</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">HTML / CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Agile / Scrum</span>
+                            <span class="tech-tag">Network Troubleshooting</span>
+                            <span class="tech-tag">Software Testing</span>
+                            <span class="tech-tag">Google Analytics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Skills &amp; Technologies</h2>
+                <p class="section-subtitle">A comprehensive overview of my technical and professional capabilities.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category fade-in">
+                    <div class="skill-category-title"><i class="fas fa-code"></i> Software Development</div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Flutter / Dart</span><span class="skill-level">Proficient</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">HTML / CSS</span><span class="skill-level">Advanced</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">JavaScript</span><span class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Bootstrap</span><span class="skill-level">Proficient</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">MySQL</span><span class="skill-level">Proficient</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="76"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category fade-in">
+                    <div class="skill-category-title"><i class="fas fa-bug"></i> Software Testing</div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Test Case Documentation</span><span class="skill-level">Advanced</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Defect Tracking</span><span class="skill-level">Proficient</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Test Planning</span><span class="skill-level">Advanced</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Bug Investigation</span><span class="skill-level">Proficient</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Agile / Scrum</span><span class="skill-level">Proficient</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category fade-in">
+                    <div class="skill-category-title"><i class="fas fa-server"></i> IT Infrastructure</div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Network Troubleshooting</span><span class="skill-level">Proficient</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Server Management</span><span class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Hardware &amp; Software Support</span><span class="skill-level">Proficient</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Database Administration</span><span class="skill-level">Intermediate</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span class="skill-name">Google Analytics</span><span class="skill-level">Certified</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="74"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="experience" id="experience">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Career</span>
+                <h2 class="section-title">Work Experience</h2>
+                <p class="section-subtitle">My professional journey across IT support, project management, and production operations.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="marriott-grid">
+                            <div class="marriott-left">
+                                <div class="timeline-company">Marriott Hotels</div>
+                                <div class="timeline-role">Technical Support Intern</div>
+                                <div class="timeline-location"><i class="fas fa-map-marker-alt"></i> Clark Freeport and Special Economic Zone</div>
+                                <ul class="timeline-duties">
+                                    <li>Network troubleshooting and managing databases across hotel infrastructure</li>
+                                    <li>Provided technical support for all hardware and software issues</li>
+                                    <li>Monitored and managed servers to ensure system availability and performance</li>
+                                </ul>
+                            </div>
+                            <div class="marriott-right">
+                                <span class="timeline-period">Dec 2025 – Mar 2026</span>
+                                <div class="logo-circle-wrap"><img src="marriott-logo.png" alt="Marriott Clark Logo" class="company-logo-circle"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="marriott-grid">
+                            <div class="marriott-left">
+                                <div class="timeline-company">Thesis: iGearSync Tool</div>
+                                <div class="timeline-role">Project Manager</div>
+                                <div class="timeline-location"><i class="fas fa-map-marker-alt"></i> Dominican College of Tarlac</div>
+                                <ul class="timeline-duties">
+                                    <li>Participated in designing and developing the front-end application interface</li>
+                                    <li>Created comprehensive test plans and tested the application using various approaches</li>
+                                    <li>Authored technical documentation and implemented Agile methodology processes</li>
+                                    <li>Investigated, identified, and tracked bugs throughout the development lifecycle</li>
+                                </ul>
+                            </div>
+                            <div class="marriott-right">
+                                <span class="timeline-period">Aug 2024 – Oct 2025</span>
+                                <div class="logo-circle-wrap"><img src="igear-logo.png" alt="iGearSync Logo" class="company-logo-circle zoom-sm"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="marriott-grid">
+                            <div class="marriott-left">
+                                <div class="timeline-company">UET International Corporation</div>
+                                <div class="timeline-role">Production Staff</div>
+                                <div class="timeline-location"><i class="fas fa-map-marker-alt"></i> Central Luzon, Philippines</div>
+                                <ul class="timeline-duties">
+                                    <li>Implemented proper processes for product packaging aligned with quality standards</li>
+                                    <li>Conducted product auditing and quality assurance checks across production lines</li>
+                                </ul>
+                            </div>
+                            <div class="marriott-right">
+                                <span class="timeline-period">Jul 2018 – Jul 2022</span>
+                                <div class="logo-circle-wrap"><img src="uet-logo.png" alt="UET International Corporation Logo" class="company-logo-circle no-zoom"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Work</span>
+                <h2 class="section-title">Portfolio</h2>
+                <p class="section-subtitle">A showcase of my projects — from academic work to personal builds.</p>
+            </div>
+
+            <div class="portfolio-filter fade-in">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="thesis">Thesis</button>
+            </div>
+
+            <div class="portfolio-grid" id="portfolioGrid">
+
+                <!-- Thesis: iGearSync Tool -->
+                <div class="project-card fade-in" data-category="thesis mobile">
+                    <div class="project-image" style="background: linear-gradient(135deg, #0d9488 0%, #6366f1 100%);">
+                        <i class="fas fa-sync-alt project-image-icon"></i>
+                        <span class="project-type-badge">Thesis</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-title">iGearSync Tool</div>
+                        <div class="project-description">
+                            A synchronization tool developed as a thesis project at Dominican College of Tarlac.
+                            Served as Project Manager overseeing front-end development, testing strategy,
+                            documentation, and Agile implementation.
+                        </div>
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Project Management</span>
+                            <span class="project-tag">Agile</span>
+                            <span class="project-tag">QA Testing</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link outline">
+                                <i class="fas fa-file-alt"></i> Documentation
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placeholder Project 2 -->
+                <div class="project-card fade-in" data-category="web">
+                    <div class="project-image" style="background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);">
+                        <i class="fas fa-globe project-image-icon"></i>
+                        <span class="project-type-badge">Web</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-title">Project Title Here</div>
+                        <div class="project-description">
+                            Paste your project description here. What does it do? What problem does it solve?
+                            What was your specific role and contribution?
+                        </div>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML / CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">Bootstrap</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link primary">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="project-link outline">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placeholder Project 3 -->
+                <div class="project-card fade-in" data-category="mobile">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);">
+                        <i class="fas fa-mobile-alt project-image-icon"></i>
+                        <span class="project-type-badge">Mobile</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-title">Project Title Here</div>
+                        <div class="project-description">
+                            Paste your project description here. What does it do? What problem does it solve?
+                            What was your specific role and contribution?
+                        </div>
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">MySQL</span>
+                            <span class="project-tag">Dart</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link primary">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="project-link outline">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add More Projects Card -->
+                <div class="add-project-card fade-in" id="addProjectCard">
+                    <div class="add-project-icon"><i class="fas fa-plus"></i></div>
+                    <div class="add-project-text">
+                        <strong>Add Your Projects</strong>
+                        Edit the HTML to replace the placeholder cards above with your real projects.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="education" id="education">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Academic</span>
+                <h2 class="section-title">Education</h2>
+                <p class="section-subtitle">My academic background and achievements.</p>
+            </div>
+
+            <div class="education-grid fade-in">
+                <div class="education-card">
+                    <div class="education-icon"><i class="fas fa-university"></i></div>
+                    <div class="education-info">
+                        <h4>Bachelor of Science in Information Technology</h4>
+                        <div class="education-school">Dominican College of Tarlac</div>
+                        <div class="education-period"><i class="fas fa-calendar-alt"></i> 2022 – 2026</div>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="education-icon"><i class="fas fa-school"></i></div>
+                    <div class="education-info">
+                        <h4>High School Diploma</h4>
+                        <div class="education-school">Dominican College of Tarlac</div>
+                        <div class="education-period"><i class="fas fa-calendar-alt"></i> June 2011 – March 2015</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 4rem;" class="fade-in">
+                <div class="section-header" style="margin-bottom: 2rem;">
+                    <span class="section-tag">Recognition</span>
+                    <h2 class="section-title">Certifications &amp; Awards</h2>
+                </div>
+                <div class="certs-grid">
+                    <div class="cert-card">
+                        <div class="cert-icon google"><i class="fab fa-google"></i></div>
+                        <div class="cert-info">
+                            <h4>Google Analytics Individual Qualification</h4>
+                            <p>Google Certified</p>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon award"><i class="fas fa-award"></i></div>
+                        <div class="cert-info">
+                            <h4>Dean's Lister — 1st Semester 2023–2024</h4>
+                            <p>Dominican College of Tarlac</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have an opportunity or project in mind? I'd love to hear from you.</p>
+            </div>
+            <div class="contact-grid fade-in">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>
+                        I am open to new opportunities in software development, IT support, and quality assurance.
+                        Whether you have a job opening, a project collaboration, or just want to connect,
+                        feel free to reach out anytime.
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:jadejec.jc@gmail.com" class="contact-link-item">
+                            <div class="contact-link-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-link-text">
+                                <small>Email</small>
+                                <span>jadejec.jc@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:09566900806" class="contact-link-item">
+                            <div class="contact-link-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-link-text">
+                                <small>Phone</small>
+                                <span>09566900806</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/jade-adonis-cordero-987897201" target="_blank" class="contact-link-item">
+                            <div class="contact-link-icon"><i class="fab fa-linkedin"></i></div>
+                            <div class="contact-link-text">
+                                <small>LinkedIn</small>
+                                <span>jade-adonis-cordero</span>
+                            </div>
+                        </a>
+                        <a href="#" class="contact-link-item" style="cursor: default;">
+                            <div class="contact-link-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-link-text">
+                                <small>Location</small>
+                                <span>Concepcion, Tarlac, Philippines</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">First Name</label>
+                                <input type="text" class="form-input" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Last Name</label>
+                                <input type="text" class="form-input" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Subject</label>
+                            <input type="text" class="form-input" placeholder="Job Opportunity / Collaboration / Inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-textarea" placeholder="Tell me about your project or opportunity..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-text">
+                &copy; 2025 Jade Adonis Cordero &mdash; Crafted with precision and care.
+            </div>
+            <div class="footer-social">
+                <a href="mailto:jadejec.jc@gmail.com" class="social-link" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/jade-adonis-cordero-987897201" target="_blank" class="social-link" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="tel:09566900806" class="social-link" title="Phone">
+                    <i class="fas fa-phone"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
